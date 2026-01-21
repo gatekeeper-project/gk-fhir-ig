@@ -3,7 +3,7 @@ FROM alpine:latest AS prerequisites
 
 RUN apk update && \
     apk add wget && \
-    apk add openjdk8-jre && \
+    apk add openjdk17-jre && \
     apk add ruby-full && \
     apk add ruby-dev && \
     apk add build-base && \
